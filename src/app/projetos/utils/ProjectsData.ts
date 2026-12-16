@@ -2,14 +2,27 @@ import type { Project } from "../types/Project";
 
 // assets
 import { useIntlayer } from "react-intlayer";
-import adultGame1 from "../assets/adult-game-1.png";
-import adultGame2 from "../assets/adult-game-2.png";
-import adultGame3 from "../assets/adult-game-3.png";
-import adultGame4 from "../assets/adult-game-4.png";
+import admeser1 from "../assets/admeser-1.png";
+import admeser2 from "../assets/admeser-2.png";
+import admeser3 from "../assets/admeser-3.png";
+import agencyAutomationDashboard1 from "../assets/agency-automation-dashboard-1.jpg";
+// import adultGame1 from "../assets/adult-game-1.png";
+// import adultGame2 from "../assets/adult-game-2.png";
+// import adultGame3 from "../assets/adult-game-3.png";
+// import adultGame4 from "../assets/adult-game-4.png";
+import coconut1 from "../assets/coconut-1.png";
+import coconut2 from "../assets/coconut-2.png";
+import coconut3 from "../assets/coconut-3.png";
+import coconut4 from "../assets/coconut-4.png";
+import coconut5 from "../assets/coconut-5.png";
+import googleProcessesAutomation1 from "../assets/google-processes-automation-1.jpg";
+import internalDocumentation1 from "../assets/internal-documentation-1.jpg";
 import jamilleSubs10 from "../assets/jamillesubs-10.png";
 import jamilleSubs7 from "../assets/jamillesubs-7.png";
 import jamilleSubs8 from "../assets/jamillesubs-8.png";
 import jamilleSubs9 from "../assets/jamillesubs-9.png";
+import livein1 from "../assets/livein-1.png";
+import livein2 from "../assets/livein-2.png";
 import mtsSensores1 from "../assets/mts-sensores-1.png";
 import mtsSensores2 from "../assets/mts-sensores-2.png";
 import mtsSensores3 from "../assets/mts-sensores-3.png";
@@ -17,9 +30,19 @@ import mtsSensores4 from "../assets/mts-sensores-4.png";
 import mtsSensores5 from "../assets/mts-sensores-5.png";
 import mtsSensoresCliente1 from "../assets/mts-sensores-cliente-1.png";
 import mtsSensoresOld1 from "../assets/mts-sensores-old-1.png";
-import rickAndMorty1 from "../assets/rick-and-morty-project-1.png";
-import rickAndMorty2 from "../assets/rick-and-morty-project-2.jpg";
-import rickAndMorty3 from "../assets/rick-and-morty-project-3.png";
+import oftalmocenter1 from "../assets/oftalmocenter-1.png";
+import oftalmocenter2 from "../assets/oftalmocenter-2.png";
+import oftalmocenter3 from "../assets/oftalmocenter-3.png";
+import oftalmocenter4 from "../assets/oftalmocenter-4.png";
+import opticaImperial1 from "../assets/optica-imperial-1.png";
+import opticaImperial2 from "../assets/optica-imperial-2.png";
+import opticaImperial3 from "../assets/optica-imperial-3.png";
+// import rickAndMorty1 from "../assets/rick-and-morty-project-1.png";
+// import rickAndMorty2 from "../assets/rick-and-morty-project-2.jpg";
+// import rickAndMorty3 from "../assets/rick-and-morty-project-3.png";
+import silvana1 from "../assets/silvana-1.png";
+import silvana2 from "../assets/silvana-2.png";
+import silvana3 from "../assets/silvana-3.png";
 
 export const useProjectsService = () => {
 	const { projects: projectsIntl } = useIntlayer("projects")
@@ -115,6 +138,146 @@ export const useProjectsService = () => {
 				},
 			},
 			{
+				title: projectsIntl.agency_automation_dashboard.title,
+				projectLevel: 5,
+				images: [agencyAutomationDashboard1.src],
+				imageAlt: projectsIntl.agency_automation_dashboard.image_alt,
+				description: {
+					summary: projectsIntl.agency_automation_dashboard.description.summary,
+					projectDetails:
+						projectsIntl.agency_automation_dashboard.description.project_details,
+					techsUsed:
+						projectsIntl.agency_automation_dashboard.description.techs_used,
+				},
+			},
+			{
+				title: projectsIntl.google_processes_automation.title,
+				projectLevel: 4,
+				images: [googleProcessesAutomation1.src],
+				imageAlt: projectsIntl.google_processes_automation.image_alt,
+				description: {
+					summary: projectsIntl.google_processes_automation.description.summary,
+					projectDetails:
+						projectsIntl.google_processes_automation.description.project_details,
+					techsUsed:
+						projectsIntl.google_processes_automation.description.techs_used,
+				},
+			},
+			{
+				title: projectsIntl.internal_documentation.title,
+				projectLevel: 4,
+				images: [internalDocumentation1.src],
+				imageAlt: projectsIntl.internal_documentation.image_alt,
+				description: {
+					summary: projectsIntl.internal_documentation.description.summary,
+					projectDetails:
+						projectsIntl.internal_documentation.description.project_details,
+					techsUsed:
+						projectsIntl.internal_documentation.description.techs_used,
+				},
+			},
+			{
+				title: projectsIntl.admeser.title,
+				projectLevel: 3,
+				images: [admeser1.src, admeser2.src, admeser3.src],
+				imageAlt: projectsIntl.admeser.image_alt,
+				description: {
+					summary: projectsIntl.admeser.description.summary,
+					projectDetails: projectsIntl.admeser.description.project_details,
+					techsUsed: projectsIntl.admeser.description.techs_used,
+				},
+				externalLinks: {
+					projectLink: "https://admeser.com.br",
+				},
+			},
+			{
+				title: projectsIntl.coconut_tree.title,
+				projectLevel: 3,
+				images: [
+					coconut1.src,
+					coconut2.src,
+					coconut3.src,
+					coconut4.src,
+					coconut5.src,
+				],
+				imageAlt: projectsIntl.coconut_tree.image_alt,
+				description: {
+					summary: projectsIntl.coconut_tree.description.summary,
+					projectDetails:
+						projectsIntl.coconut_tree.description.project_details,
+					techsUsed: projectsIntl.coconut_tree.description.techs_used,
+				},
+				externalLinks: {
+					projectLink: "https://coconuttreebrasil.com.br",
+				},
+			},
+			{
+				title: projectsIntl.oftalmocenter.title,
+				projectLevel: 3,
+				images: [
+					oftalmocenter1.src,
+					oftalmocenter2.src,
+					oftalmocenter3.src,
+					oftalmocenter4.src,
+				],
+				imageAlt: projectsIntl.oftalmocenter.image_alt,
+				description: {
+					summary: projectsIntl.oftalmocenter.description.summary,
+					projectDetails:
+						projectsIntl.oftalmocenter.description.project_details,
+					techsUsed: projectsIntl.oftalmocenter.description.techs_used,
+				},
+				externalLinks: {
+					projectLink: "https://oftalmocenter.med.br",
+				},
+			},
+			{
+				title: projectsIntl.live_in_studios.title,
+				projectLevel: 2,
+				images: [livein2.src, livein1.src],
+				imageAlt: projectsIntl.live_in_studios.image_alt,
+				description: {
+					summary: projectsIntl.live_in_studios.description.summary,
+					projectDetails:
+						projectsIntl.live_in_studios.description.project_details,
+					techsUsed: projectsIntl.live_in_studios.description.techs_used,
+				},
+				externalLinks: {
+					projectLink: "https://liveinstudios.com.br",
+				},
+			},
+			{
+				title: projectsIntl.optica_imperial.title,
+				projectLevel: 2,
+				images: [opticaImperial1.src, opticaImperial2.src, opticaImperial3.src],
+				imageAlt: projectsIntl.optica_imperial.image_alt,
+				description: {
+					summary: projectsIntl.optica_imperial.description.summary,
+					projectDetails:
+						projectsIntl.optica_imperial.description.project_details,
+					techsUsed: projectsIntl.optica_imperial.description.techs_used,
+				},
+				externalLinks: {
+					projectLink: "https://opticaimperial.com.br",
+				},
+			},
+			{
+				title: projectsIntl.silvana_santos.title,
+				projectLevel: 2,
+				images: [silvana1.src, silvana2.src, silvana3.src],
+				imageAlt: projectsIntl.silvana_santos.image_alt,
+				description: {
+					summary: projectsIntl.silvana_santos.description.summary,
+					projectDetails:
+						projectsIntl.silvana_santos.description.project_details,
+					techsUsed: projectsIntl.silvana_santos.description.techs_used,
+				},
+				externalLinks: {
+					projectLink: "https://silvanasantosmassoterapia.com.br",
+				},
+			},
+			/*
+			{
 				title: projectsIntl.adult_game.title,
 				projectLevel: 2,
 				images: [
@@ -151,6 +314,7 @@ export const useProjectsService = () => {
 					projectLink: "https://rick-and-morty-terminal-game.vercel.app/",
 				},
 			},
+			*/
 		];
 
 		return Promise.resolve(projects);

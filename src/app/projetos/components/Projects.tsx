@@ -7,6 +7,7 @@ import "swiper/css/pagination";
 import { Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import Lightbox from "yet-another-react-lightbox";
+import Zoom from "yet-another-react-lightbox/plugins/zoom";
 import "yet-another-react-lightbox/styles.css";
 import type { Project } from "../types/Project";
 import { useProjectsService } from "../utils/ProjectsData";
@@ -194,6 +195,8 @@ export const Projects = ({ isPreview }: ProjectProps) => {
 				close={() => setLightboxOpen(false)}
 				slides={images}
 				index={currentImageIndex}
+				plugins={[Zoom]}
+				zoom={{ scrollToZoom: true }}
 			/>
 
 			{/* {selectedProjectImg && (

@@ -29,6 +29,19 @@ export const useExperiencesService = () => {
 			// WORK EXPERIENCES
 			{
 				period: {
+					start: formatPeriod(1, 6, 2026),
+					end: formatCurrentDate(),
+				},
+				professionalType: "work",
+				isMyCurrentExperience: true,
+				positionName: experiencesIntl.work.nera_digital.position,
+				companyName: "Agência Nera Digital",
+				mainRole: experiencesIntl.work.nera_digital.main_role,
+				mainTools:
+					"Claude code, Next.js, Wordpress, Shopify, Tray, VPS Hostinger, Node, Supabase, phpMyAdmin",
+			},
+			{
+				period: {
 					start: formatPeriod(1, 7, 2025),
 					end: formatPeriod(20, 12, 2025),
 				},
@@ -52,10 +65,9 @@ export const useExperiencesService = () => {
 			{
 				period: {
 					start: formatPeriod(1, 10, 2023),
-					end: formatCurrentDate(),
+					end: formatPeriod(18, 12, 2026),
 				},
 				professionalType: "work",
-				isMyCurrentExperience: true,
 				positionName: experiencesIntl.work.etc_filmes.position,
 				companyName: "ETC Filmes",
 				mainRole: experiencesIntl.work.etc_filmes.main_role,

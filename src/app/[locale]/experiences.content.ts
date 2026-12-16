@@ -63,6 +63,16 @@ const experiencesContent = {
 
             // WORK
             work: {
+                nera_digital: {
+                    position: t({
+                        en: "Web Developer - Nera Digital Agency: Self-employed",
+                        "pt-BR": "Desenvolvedor Web - Agência Nera Digital: Autônomo",
+                    }),
+                    main_role: t({
+                        en: "Web Development & Digital Solutions\n\nI work on the development and management of custom web solutions, focused on performance, SEO and scalability. Among the main activities I develop at the agency are:\n\n🌐 SEO-focused institutional websites — development with WordPress and Next.js, with technical search engine optimization and performance best practices.\n\n🛒 Custom e-commerces — implementation and customization of online stores on Shopify and Tray, with tailor-made solutions for each client.\n\n⚙️ Internal web applications — development of internal systems in the JavaScript ecosystem (Next.js, Node and Supabase), including integration with Resend for OTP codes and secure authentication.\n\n🖥️ Website management on servers — administration and maintenance of environments on Hostinger and ValueHost, ensuring availability, security and stability.\n\n🤖 Claude Code in the workflow — day-to-day use of AI for code optimization, SEO audits, custom skills creation and design support, increasing productivity and delivery quality.",
+                        "pt-BR": "Desenvolvimento Web & Soluções Digitais\n\nAtuo no desenvolvimento e na gestão de soluções web sob medida, com foco em performance, SEO e escalabilidade. Entre as principais atividades que desenvolvo na agência, destacam-se:\n\n🌐 Sites institucionais com foco em SEO — desenvolvimento em WordPress e Next.js, com otimização técnica para mecanismos de busca e boas práticas de performance.\n\n🛒 E-commerces personalizados — implementação e customização de lojas virtuais em Shopify e Tray, com soluções sob medida para cada cliente.\n\n⚙️ Aplicações web internas — desenvolvimento de sistemas internos em ambiente JavaScript (Next.js, Node e Supabase), incluindo integração com Resend para envio de códigos OTP e autenticação segura.\n\n🖥️ Gerenciamento de sites em servidores — administração e manutenção de ambientes em Hostinger e ValueHost, garantindo disponibilidade, segurança e estabilidade.\n\n🤖 Uso de Claude Code no fluxo de trabalho — aplicação de IA no dia a dia para otimização de código, auditorias de SEO, criação de skills personalizadas e apoio ao design, aumentando produtividade e qualidade nas entregas.",
+                    }),
+                },
                 emsa_com: {
                     position: t({
                         en: "Frontend Web Developer",
